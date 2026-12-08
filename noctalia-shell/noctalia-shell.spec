@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           noctalia-shell
-Version:		5.6.0
+Version:		5.7.0
 
 Release:        %autorelease
 Summary:        A Quickshell-based custom shell setup
